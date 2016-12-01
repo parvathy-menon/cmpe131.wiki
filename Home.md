@@ -9,7 +9,7 @@ TypeIO is a Ruby on Rails application that provides professionals an efficient w
 # System Requirements
 To run TypeIO, you must install minimum versions of Rails 4.2.2 and Ruby 1.9.3, although Ruby 2.0+ is preferred. 
 
-# Installation/Running Application
+# Install and Run the Application
 Download the repository to the file directory of your choice, and unzip the contents. In a Terminal (Bash) window, navigate to the "type" directory in the folder.
 
     cd type
