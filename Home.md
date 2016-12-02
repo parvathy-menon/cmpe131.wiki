@@ -4,7 +4,7 @@ Collaborators: Parvathy Menon (parvathy-menon), Vijay Dhanota (vjdhanota), Grant
 
 #Overview
 
-TypeIO is a Ruby on Rails application that provides professionals an efficient way to broadcast ideas to professional groups, as well as a tool for users to save their own notes. Users and groups use a cork-screw style bulletin board view, where they can create posts (TypeIOs) that will display in a sticky-note view on the bulletin board. Each TypeIO has a like and comment button, and TypeIOs can be filtered to be viewed by popularity, most recent, etc. Users are not able to access boards that they do not have access to, such as other user boards, or boards of groups they are not a part of. 
+TypeIO is a Ruby on Rails application that provides professionals an efficient way to broadcast ideas to groups, as well as a tool for users to save their own notes. Users and groups use a cork-screw style bulletin board view, where they can create posts (TypeIOs) that will display in a sticky-note view on the bulletin board. Each TypeIO has a like and comment button, and TypeIOs can be filtered to be viewed by popularity, most recent, etc. Users are not able to access boards that they do not have access to, such as other user boards, or boards of groups they are not a part of. 
 
 # System Requirements
 To run TypeIO, you must install minimum versions of Rails 4.2.2 and Ruby 1.9.3, although Ruby 2.0+ is preferred. 
