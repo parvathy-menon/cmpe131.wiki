@@ -30,7 +30,7 @@ If any migrations are pending, you may have to run the following command before 
 
     rake db:migrate 
 
-Some machines such as versions of MacOS may require the following command when running migrations: 
+Some versions of MacOS may require the following command when running migrations: 
 
     bundle exec rake db:migrate
 
